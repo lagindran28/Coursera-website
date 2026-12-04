@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: #fff;
+  color: #333;
+}
+
+body.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#navMenu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+#navMenu a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#menuBtn {
+  display: none;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+section {
+  margin: 40px 0;
+}
+
+/* Responsive for mobile - 2pts */
+@media (max-width: 768px) {
+  #menuBtn {
+    display: block;
+  }
+  #navMenu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+  #navMenu.active {
+    display: flex;
+  }
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+}

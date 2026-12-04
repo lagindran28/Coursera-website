@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">My Portfolio</h1>
+      <button id="menuBtn" aria-label="Toggle menu">☰</button>
+      <ul id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeBtn">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="profile.jpg" alt="Portrait of me smiling" width="200">
+      <p>Hi, I'm a web developer learning HTML, CSS, and JavaScript. I build responsive websites.</p>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <article>
+          <img src="project1.jpg" alt="Screenshot of my first website project">
+          <h3>Project 1</h3>
+          <p>A responsive landing page built with HTML and CSS.</p>
+        </article>
+        <article>
+          <img src="project2.jpg" alt="Screenshot of my calculator app project">
+          <h3>Project 2</h3>
+          <p>An interactive calculator built with JavaScript.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
